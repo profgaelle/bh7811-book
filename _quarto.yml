@@ -1,0 +1,34 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "Behavioural Science and Data Analytics"
+  subtitle: "Designing a pre-registered experiment for organisations"
+  author: "Gaëlle Vallée-Tourangeau"
+  downloads: [pdf]
+  chapters:
+    - index.md
+    - ch01-behavioural-challenges.md
+    - ch02-one-comparison.md
+    - ch03-lack-of-fit.md
+    - ch04-t-test-and-power.md
+    - ch05-aesthetics-creativity-wellbeing.md
+    - ch06-2x2-mixed-design.md
+    - ch07-analysing-2x2.md
+    - ch08-build-your-study.md
+    - ch09-plan-your-analysis.md
+    - references.md
+
+bibliography: references.bib
+csl: apa.csl
+lang: en-GB
+license: "CC BY"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+  pdf:
+    documentclass: scrreprt
+    papersize: a4

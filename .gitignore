@@ -1,0 +1,6 @@
+/.quarto/
+/_book/
+.obsidian/
+.DS_Store
+
+**/*.quarto_ipynb

@@ -1,23 +1,5 @@
 ---
-title: "Two conditions: the t-test and power"
+title: "Does a candidate's gender change how they are rated?"
 ---
 
-## Where this chapter sits
-
-## Why this matters
-
-## By the end of this chapter you will be able to
-
-1.
-2.
-3.
-
-## Worked example
-
-## Common mistakes
-
-## Check your understanding
-
-## Action Item for your report
-
-## References
+Coming soon.

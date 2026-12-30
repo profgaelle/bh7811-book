@@ -445,7 +445,7 @@
           <!-- These variables indicate that the letter is retrievable by the reader. If not, use the APA in-text-only personal communication format. -->
           <if match="any" variable="archive archive-place container-title DOI number publisher references URL">
             <names variable="author">
-              <name and="symbol" form="short"/>
+              <name and="text" form="short"/>
               <substitute>
                 <text macro="title-and-descriptions-short"/>
               </substitute>
@@ -466,7 +466,7 @@
       </else-if>
       <else>
         <names variable="composer">
-          <name and="symbol" form="short"/>
+          <name and="text" form="short"/>
           <substitute>
             <names variable="author"/>
             <names variable="illustrator"/>
@@ -1411,7 +1411,7 @@
   <macro name="description-interview-short">
     <names variable="interviewer">
       <label form="verb" suffix=" " text-case="capitalize-first"/>
-      <name and="symbol" form="short"/>
+      <name and="text" form="short"/>
       <substitute>
         <text macro="description-format-short"/>
       </substitute>
@@ -1443,7 +1443,7 @@
           <text macro="description-format-short"/>
           <names variable="recipient">
             <label form="verb" suffix=" "/>
-            <name and="symbol" form="short"/>
+            <name and="text" form="short"/>
           </names>
         </group>
       </if>

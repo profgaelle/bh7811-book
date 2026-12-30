@@ -1,23 +1,5 @@
 ---
-title: "Analysing and interpreting a 2x2"
+title: "When does gender matter? Reading an interaction"
 ---
 
-## Where this chapter sits
-
-## Why this matters
-
-## By the end of this chapter you will be able to
-
-1.
-2.
-3.
-
-## Worked example
-
-## Common mistakes
-
-## Check your understanding
-
-## Action Item for your report
-
-## References
+Coming soon.

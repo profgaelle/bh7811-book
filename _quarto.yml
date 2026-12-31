@@ -6,7 +6,7 @@ book:
   title: "Behavioural Science and Data Analytics"
   subtitle: "Designing a pre-registered experiment for organisations"
   author: "Gaëlle Vallée-Tourangeau"
-  downloads: [pdf]
+  downloads: [pdf, epub]
   chapters:
     - index.md
     - ch01-behavioural-challenges.md
@@ -28,6 +28,8 @@ license: "CC BY"
 format:
   html:
     theme: cosmo
+    toc: true
+  epub:
     toc: true
   pdf:
     documentclass: scrreprt

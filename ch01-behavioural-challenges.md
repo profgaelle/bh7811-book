@@ -80,7 +80,7 @@ Your report is a pre-registered plan. You'll design the study, build the survey 
 
 ### What goes into your report
 
-The flowchart in the assessment brief has one row for each marking criterion. Read each row from left to right: what is marked, how you practise it in class and where it goes in your report.
+The flowchart in the [assessment brief][brief] (on Canvas, for Kingston students) has one row for each marking criterion. Read each row from left to right: what is marked, how you practise it in class and where it goes in your report.
 
 | Criterion                                          | You practise it by                                                                          | It becomes                                                                                   |
 | -------------------------------------------------- | ------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
@@ -187,6 +187,60 @@ For each source you keep, write down:
 
 Open every paper before you cite it, and check that it says what you think it says. This applies to references suggested by a colleague, a website or a generative AI tool.
 
+## Four cases
+
+Each of these cases describes an experiment that tried to change what people do at work. You'll explain one of them in class (see Task 1 below).
+
+In the graphs, a star marks a statistically significant difference. This means that a difference this large would be unlikely if the change had made no difference.
+
+### Case 1: the factory floor
+
+**The problem.** In a garment factory in China, workers threw scraps of cloth on the floor. The scraps piled up, slowed the work down and meant that the factory needed extra cleaners. Every worker had a bin within reach. The managers had already tried a rule, a bell to remind people to tidy up and a monthly fine, but nothing changed. Workers were paid for each piece they finished, so stopping to use the bin cost them time and money.
+
+**What the researchers did.** @wu2021 put pictures of golden coins on the floor. In this part of China, golden coins are a sign of good luck, so workers might want to keep them clean. The study took place in six departments over 20 weeks. The coins were put down, taken away and then put back. In each department, the days for putting them down the first time and for taking them away were chosen at random. Every day, photos were taken of the floors. People who didn't know what the study was about then rated the waste in each photo, from 1 (no waste) to 5 (a lot of waste).
+
+![Average waste on the factory floor, before and after the coins were used.](images/ch01-case1.png){fig-alt="Line graph of the average waste rating, from 1 for no waste to 5 for a lot of waste. Before the coins it was 2.5. With coins it was 2.0. When the coins were taken away it was 2.4. When they were put back it was 2.2. Only the first time with coins is significantly different from before."}
+
+**What they found.** With the coins on the floor, there was about 20 per cent less waste, and the difference was statistically significant. When the coins were taken away, the waste went up again. When they were put back, the waste wasn't significantly lower than at the start, once the researchers took into account that it was slowly going down anyway. Some workers had started to question whether the coins were lucky.
+
+**Sharpen your critical thinking:** Why might the coins have worked the first time but not the second?
+
+### Case 2: the text message
+
+**The problem.** A job centre in Bedford, in the UK, ran recruitment events with large employers. People who came had a good chance of finding a job. The job centre invited jobseekers by text message, but few of them came.
+
+**What the researchers did.** @sanders2019 wrote four versions of the message and chose at random which one each person received. In all, 1,224 jobseekers took part. The first version gave the details of the event. Each of the others added something to the one before: the jobseeker's first name, then the name of their adviser, then the words 'I've booked you a place. Good luck'.
+
+![How many people came to the event after each message.](images/ch01-case2.png){fig-alt="Bar chart of how many people out of 100 came to the event. Details of the event: 11. Adding the person's name: 15. Adding the adviser's name: 17. Adding I've booked you a place, good luck: 27. The last two are significantly different from the first."}
+
+**What they found.** After the first message, about one person in ten came. After the last one, more than one in four did. Adding only the person's name didn't make a statistically significant difference. Adding the adviser's name as well did, and the last message worked better than all the others.
+
+**Sharpen your critical thinking:** The last message has everything the other three have, and more. How could you find out which part made the difference?
+
+### Case 3: the postcard
+
+**The problem.** The police in Chattanooga, a city in the United States, wanted more people to apply, and a wider range of people. At the time, 78 per cent of officers were white and 93 per cent were men, while only 56 per cent of the people in the city were white. Police adverts often talk about serving the community, and this might only attract people who were going to apply anyway.
+
+**What the researcher did.** @linos2018 worked with the police to send postcards to almost 10,000 people, chosen at random from a list of voters. Almost 12,000 others on the list received nothing. There were four postcards, each with a different message: serving the community, the impact you could have on it, the challenge of the job or a long-term career.
+
+![How many people applied after each postcard.](images/ch01-case3.png){fig-alt="Bar chart of how many people out of 1,000 applied. No postcard: 2. Service: 3. Impact on the community: 4. Long-term career: 6. Challenge: 6. Career and challenge are significantly different from no postcard."}
+
+**What she found.** Very few people applied in any group, which is what you'd expect from a postcard. But people who received the challenge or the career postcard were about three times as likely to apply as people who received nothing. These differences were statistically significant. The differences for the service and impact postcards weren't. The challenge and career messages also seemed to work particularly well for people of colour.
+
+**Sharpen your critical thinking:** What do you learn when you compare a postcard with no postcard? What do you learn when you compare two postcards?
+
+### Case 4: the video message
+
+**The problem.** Leaders often tell people why their work matters, hoping that they'll work harder. But people might not believe them, because leaders have something to gain.
+
+**What the researchers did.** @grant2011 asked 103 university students to correct a research paper written by an international PhD student. The paper had 88 mistakes in it. The students took part online and were placed at random in one of three groups. One group started straight away. The other two first watched a video about a programme that helps international PhD students publish their work. The woman in the video and what she said about the programme were the same. In one group she introduced herself as the director. In the other, she was a PhD student who had been helped by the programme.
+
+![How many errors people corrected after each video.](images/ch01-case4.png){fig-alt="Bar chart of how many errors out of 88 people corrected. No video: 24. Video from the director: 25. Video from someone who had benefited: 33. Only the last is significantly different from no video."}
+
+**What they found.** People who heard from the PhD student corrected about eight more errors than people who heard from the director, and the difference was statistically significant. The director's video made no significant difference compared with no video at all. People were also a little more suspicious of the director.
+
+**Sharpen your critical thinking:** The people in this study were students who didn't know the director. Would you expect the same result with employees who know their manager well?
+
 ## In-class task instructions
 
 The following instructions will be used in class to facilitate your learning and help you share experiences with your classmates. If you missed the session, you can complete every task on your own by following the notes marked 'On your own'.
@@ -199,23 +253,19 @@ Write down one time at work when people did not do what a policy, a system or a 
 
 Tell your partner about your example, then listen to theirs. Introduce your partner and their example to the group.
 
-As a group, agree how you'll discuss and disagree during the module. Decide together how to finish two sentences, one starting 'When we discuss ideas, we will' and the other 'When we disagree, we will'.
-
-**On your own:** write your own ending to each sentence and bring it to the next session.
-
 ### Task 1: explain a case and apply it
 
-Chapter 3 of @hallsworth2020 has five short cases: rules, incentives, information, environment and process.
+Go back to the four cases in this chapter.
 
 1. In a small group, choose one case and read it.
 2. Prepare a two-minute explanation for the class: whose behaviour was the target, what was changed and what happened.
-3. Choose one workplace example from the starter. Say how the idea in your case could be used there, and what might stop it working.
+3. Choose one of the examples your group wrote for the starter. Say how you could use the idea from your case to change what people do, and what might stop it working.
 
-**On your own:** write three sentences to explain the case and two to apply it to your own example.
+**On your own:** write three sentences to explain the case, and two to say how you could use its idea in your own example.
 
 ### Task 2: question the assessment brief
 
-1. Read the flowchart in the assessment brief, one row at a time.
+1. Read the flowchart in the [assessment brief][brief], one row at a time.
 2. Read the marking criteria for the same rows.
 3. Write three questions about anything that is unclear.
 4. Compare your questions with another pair. Answer the ones you can from the brief and bring the rest to the class.
@@ -290,3 +340,5 @@ To read more about the ideas in this chapter:
 
 - @hallsworth2020, chapter 1, is a longer introduction to the behavioural insights approach.
 - @chambers2022 explain Registered Reports, a type of article in which a journal reviews the plan before the data are collected.
+
+[brief]: https://canvas.kingston.ac.uk/courses/36451/assignments/221457
